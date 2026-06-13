@@ -1,0 +1,25 @@
+# Backend
+backend/target/
+backend/keystore/
+backend/*.log
+backend/logs/
+*.class
+*.jar
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — runtime keystores excluded, but HTTPS cert committed
+backend/keystore/pki-store.jks
+application-local.properties
